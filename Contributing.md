@@ -1,5 +1,3 @@
-# Contributing to Lucia
-
 ### Initial Steps:
 
 1. Fork this repository and clone it to your local machine
