@@ -9,5 +9,5 @@
 **Codebase Documentation**
 <br>_Get started on running/developing Lucia._
 
-- [`WORKFLOW.md`](https://github.com/aidenybai/lucia/tree/master/docs/WORKFLOW.md) - How to get started with iterating, building, and ad-hoc testing Lucia.
-- [`CORE.md`](https://github.com/aidenybai/lucia/tree/master/docs/CORE.md) - Understanding the internals and how the core is structured.
+- [Workflow Documentation](Workflow_Documentation) - How to get started with iterating, building, and ad-hoc testing Lucia.
+- [Core Documentation](Core_Documentation) - Understanding the internals and how the core is structured.
