@@ -1,8 +1,8 @@
 **Overall Guidelines**
 <br>_First time contributing to Lucia? Look no further! :)_
 
-- [`CONTRIBUTING.md`](guidelines/CONTRIBUTING.md) - Our standards for contributing, here on Github and anywhere else!
-- [`CODE_OF_CONDUCT.md`](guidelines/CODE_OF_CONDUCT.md) - Our guidelines and conduct rules for contributors!
+- [`CONTRIBUTING.md`](guidelines/Contributing) - Our standards for contributing, here on Github and anywhere else!
+- [`CODE_OF_CONDUCT.md`](guidelines/Code of Conduct) - Our guidelines and conduct rules for contributors!
 
 **Codebase Documentation**
 <br>_Get started on running/developing Lucia._
