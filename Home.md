@@ -9,5 +9,5 @@
 **Codebase Documentation**
 <br>_Get started on running/developing Lucia._
 
-- [Workflow Documentation](Workflow_Documentation) - How to get started with iterating, building, and ad-hoc testing Lucia.
-- [Core Documentation](Core_Documentation) - Understanding the internals and how the core is structured.
+- [Workflow Documentation](Workflow-Documentation) - How to get started with iterating, building, and ad-hoc testing Lucia.
+- [Core Documentation](Core-Documentation) - Understanding the internals and how the core is structured.
