@@ -1,8 +1,7 @@
 # Directory
 
-_An organized index of all wiki pages!_
+_An organized index of all [wiki](Home) pages!_
 
-[Home](Home)
 <details open>
   <summary>Guidelines</summary>
   <ul>
