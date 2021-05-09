@@ -1,5 +1,3 @@
-## Lucia Documentation
-
 **Overall Guidelines**
 <br>_First time contributing to Lucia? Look no further! :)_
 
