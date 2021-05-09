@@ -4,12 +4,12 @@ _An organized index of all wiki pages!_
 
 [Home](Home)
 <details>
- <summary>Guidelines</summary>
- - [Contributing](https://github.com/aidenybai/lucia/tree/master/.github/CONTRIBUTING.md)
- - [Code of Conduct](https://github.com/aidenybai/lucia/tree/master/.github/CODE_OF_CONDUCT.md)
+  <summary>Guidelines</summary>
+  <li><a href="https://github.com/aidenybai/lucia/tree/master/.github/CONTRIBUTING.md">Contributing</a></li>
+  <li><a href="https://github.com/aidenybai/lucia/tree/master/.github/CODE_OF_CONDUCT.md">Code of Conduct</a></li>
 </details>
 <details>
- <summary>Codebase</summary>
- - [Workflow](Workflow-Documentation)
- - [Core](Core-Documentation)
+  <summary>Codebase</summary>
+  <li><a href="https://github.com/aidenybai/lucia/wiki/Core-Documentation">Core Documentation</a></li>
+  <li><a href="https://github.com/aidenybai/lucia/wiki/Workflow-Documentation">Workflow Documentation</a></li>
 </details>
