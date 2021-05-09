@@ -9,6 +9,7 @@ Lucia is written in [TypeScript](https://www.typescriptlang.org) and should be r
 - `cleanup` - This script uses [Prettier](https://prettier.io/) to format the codebase
 - `test` - This script runs unit tests (specified under `__test__` folders) using [Jest](https://jestjs.io/)
 - `release` - This script runs the aformentioned scripts and publishes the project on NPM
+_Note: other scripts are NPM lifecycle hooks and should not be run manually_
 
 ### Iterating
 
