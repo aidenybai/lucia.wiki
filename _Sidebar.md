@@ -1,0 +1,7 @@
+- [🏠 Home](🏠-Home)
+- **Guidelines**
+  - [🙌 Contributing](https://github.com/aidenybai/lucia/tree/master/.github/CONTRIBUTING.md)
+  - [📜 Code of Conduct](https://github.com/aidenybai/lucia/tree/master/.github/CODE_OF_CONDUCT.md)
+- **Codebase**
+  - [🔨 Workflow](Workflow-Documentation)
+  - [💖 Core](Core-Documentation)
