@@ -2,7 +2,7 @@ Lucia is written in [TypeScript](https://www.typescriptlang.org) and should be r
 
 ### Yarn Scripts
 
-- `dev` - This script builds the codebase and watches for changes into a `iife` distribution bundle using [esbuild](http://esbuild.github.io/)
+- `dev` - This script creates a `index.html` file at root and creates a development server using [Vite](https://vitejs.dev/)
 - `build` - This script builds the codebase into a `iife`, `cjs`, and `esm` format distribution bundles using [Rollup](https://rollupjs.org/)
 - `lint` - This script uses [ESLint](https://eslint.org/) to lint the codebase
 - `lint:fix` - This script uses [ESLint](https://eslint.org/) to lint the codebase and attempts to fix any errors
@@ -14,15 +14,18 @@ _Note: other scripts are NPM lifecycle hooks and should not be run manually_
 
 ### Iterating
 
-You can create a `*.html` (e.g. `test.html`) file at root to test changes in realtime. We recommend using [`live-server`](https://www.npmjs.com/package/live-server) to hot-reload the webpage on change, and edit as necessary.
-
-Below is a sample for a Lucia starter:
+Running `yarn dev` generates a `index.html` at root and runs a development server at `localhost:3000` with the following content:
 
 ```html
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <script src="./dist/lucia.dev.js"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script type="module">
+      import { init, component } from './src/browser.ts';
+      init();
+    </script>
   </head>
   <body>
     <!-- Your code here -->
