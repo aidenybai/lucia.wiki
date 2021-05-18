@@ -32,3 +32,7 @@ Running `yarn dev` generates a `index.html` at root and runs a development serve
   </body>
 </html>
 ```
+
+### Testing
+
+Ensure that you write jest unit tests so that the end coverage is `>95%`. Use `/* istanbul ignore next */` when areas are unreasonable to test **and** have proven to work at a fundamental level.
