@@ -14,24 +14,7 @@ _Note: other scripts are NPM lifecycle hooks and should not be run manually_
 
 ### Iterating
 
-Running `yarn dev` generates a `index.html` at root and runs a development server at `localhost:3000` with the following content:
-
-```html
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script type="module">
-      import { init, component } from './src/index.ts';
-      init();
-    </script>
-  </head>
-  <body>
-    <!-- Your code here -->
-  </body>
-</html>
-```
+Running `yarn dev` generates a `index.html` at root and runs a development server at `localhost:3000`.
 
 ### Testing
 
