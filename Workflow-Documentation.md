@@ -5,7 +5,6 @@ Lucia is written in [TypeScript](https://www.typescriptlang.org) and should be r
 - `dev` - This script creates a `index.html` file at root and creates a development server using [Vite](https://vitejs.dev/)
 - `build` - This script builds the codebase into a `iife`, `cjs`, and `esm` format distribution bundles using [Rollup](https://rollupjs.org/)
 - `lint` - This script uses [ESLint](https://eslint.org/) to lint the codebase
-- `lint:fix` - This script uses [ESLint](https://eslint.org/) to lint the codebase and attempts to fix any errors
 - `cleanup` - This script uses [Prettier](https://prettier.io/) to format the codebase
 - `test` - This script runs unit tests (specified under `__test__` folders) using [Jest](https://jestjs.io/)
 - `release` - This script runs the aforementioned scripts and publishes the project on NPM
