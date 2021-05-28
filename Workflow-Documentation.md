@@ -2,7 +2,7 @@ Lucia is written in [TypeScript](https://www.typescriptlang.org) and should be r
 
 ### Yarn Scripts
 
-- `dev` - This script creates a `index.html` file at root and creates a development server using [Vite](https://vitejs.dev/)
+- `dev` - This script creates a `dev` directory and creates a development server using [Vite](https://vitejs.dev/)
 - `build` - This script builds the codebase into a `iife`, `cjs`, and `esm` format distribution bundles using [Rollup](https://rollupjs.org/)
 - `lint` - This script uses [ESLint](https://eslint.org/) to lint the codebase
 - `cleanup` - This script uses [Prettier](https://prettier.io/) to format the codebase
@@ -13,7 +13,7 @@ _Note: other scripts are NPM lifecycle hooks and should not be run manually_
 
 ### Iterating
 
-Running `yarn dev` generates a `index.html` at root and runs a development server at `localhost:3000`.
+Running `yarn dev` generates a `dev` directory with `index.html`, `style.css`, `script.js` with default `water.css` styles and runs a development server at `localhost:3000`.
 
 ### Testing
 
