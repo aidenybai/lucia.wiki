@@ -13,7 +13,7 @@ _Note: other scripts are NPM lifecycle hooks and should not be run manually_
 
 ### Iterating
 
-Running `yarn dev` generates a `dev` directory with `index.html`, `style.css`, `script.js` with default `water.css` styles and runs a development server at `localhost:3000`.
+Running `yarn dev` generates a `dev` directory with `index.html`, `style.css`, `script.js` and runs a development server at `localhost:3000`.
 
 ### Testing
 
