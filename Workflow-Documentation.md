@@ -2,7 +2,7 @@ Lucia is written in [TypeScript](https://www.typescriptlang.org) and should be r
 
 ### Yarn Scripts
 
-- `dev` - This script creates a `dev` directory and creates a development server using [Vite](https://vitejs.dev/)
+- `dev` - This script creates a `dev` directory and creates a development server using [Vite](https://vitejs.dev/) (`--fresh` flag regenerates dev files)
 - `build` - This script builds the codebase into a `iife`, `cjs`, and `esm` format distribution bundles using [Rollup](https://rollupjs.org/)
 - `lint` - This script uses [ESLint](https://eslint.org/) to lint the codebase
 - `cleanup` - This script uses [Prettier](https://prettier.io/) to format the codebase
